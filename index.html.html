@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Play — Official E-Commerce Store | Mohipal Plaza, Feni</title>
+    <meta name="description" content="Shop authentic Brand New & Used iPhones and Apple accessories at Apple Play, Shop No-162, 1st Floor, Mohipal Plaza, Feni. Call/WhatsApp: 01351512487.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: '#111827',
+                        accent: '#2563eb'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobilePhoneStore",
+      "name": "Apple Play",
+      "telephone": "+8801351512487",
+      "email": "appleplay2487@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No-162, 1st Floor, Mohipal Plaza",
+        "addressLocality": "Feni",
+        "addressCountry": "BD"
+      },
+      "openingHours": "Sa-Th 10:00-21:00",
+      "sameAs": [
+        "https://www.facebook.com/share/1FW2oghpZr/?mibextid=wwXIfr",
+        "https://www.tiktok.com/@appleplay0.1"
+      ]
+    }
+    </script>
+    <style>
+        /* Ensure strictly hidden modals never flash on load */
+        .modal-hidden {
+            display: none !important;
+        }
+        /* Print styles for Cash Memo / Invoice */
+        @media print {
+            body * { visibility: hidden; }
+            #invoicePrintArea, #invoicePrintArea * { visibility: visible; }
+            #invoicePrintArea {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: #ffffff !important;
+                color: #000000 !important;
+                box-shadow: none !important;
+                padding: 20px !important;
+            }
+            .no-print { display: none !important; }
+        }
+        /* Subtle scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        .dark ::-webkit-scrollbar-thumb { background: #3f3f46; }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 font-sans antialiased transition-colors duration-200 overflow-x-hidden">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-zinc-900 text-zinc-100 dark:bg-black text-xs border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3 flex-wrap">
+                <span class="inline-flex items-center gap-1.5 font-medium">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-blue-400"></i>
+                    Shop No-162, 1st Floor, Mohipal Plaza, Feni
+                </span>
+                <span id="liveShopStatus" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-300">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    Checking hours...
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+8801351512487" class="inline-flex items-center gap-1 hover:text-white transition">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                    01351512487
+                </a>
+                <a href="https://wa.me/8801351512487" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                    WhatsApp
+                </a>
+                <span class="hidden md:inline text-zinc-400">10:00 AM – 9:00 PM (Fri Closed)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+            <!-- Custom SVG Apple Play Logo -->
+            <a href="#" onclick="resetFilters(); return false;" class="flex items-center gap-2.5 shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-black flex items-center justify-center shadow-sm border border-zinc-800">
+                    <svg viewBox="0 0 120 120" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg" aria-label="Apple Play Logo">
+                        <!-- Leaf -->
+                        <path d="M62 28 C62 16, 73 10, 79 10 C79 21, 70 29, 62 28 Z" fill="#FFFFFF"/>
+                        <!-- Upper Apple Outline -->
+                        <path d="M26 48 C27 32, 41 25, 53 31 C57 33, 63 33, 67 31 C79 25, 93 32, 94 48" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+                        <!-- Lower Apple Outline -->
+                        <path d="M28 74 C33 93, 44 106, 54 103 C58 101, 62 101, 66 103 C76 106, 87 93, 92 74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+                        <!-- Text Inside -->
+                        <text x="60" y="66" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.5">Apple Play</text>
+                    </svg>
+                </div>
+                <div class="leading-tight">
+                    <div class="font-extrabold text-lg tracking-tight">Apple Play</div>
+                    <div class="text-[11px] text-zinc-500 dark:text-zinc-400 hidden sm:block">Mohipal Plaza, Feni</div>
+                </div>
+            </a>
+
+            <!-- Desktop Search -->
+            <div class="hidden md:flex flex-1 max-w-md mx-4">
+                <div class="relative w-full">
+                    <i data-lucide="search" class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="searchInput" oninput="handleSearch(this.value)" placeholder="Search iPhone 15 Pro, AirPods, Charger..."
+                        class="w-full pl-10 pr-4 py-2 rounded-full bg-zinc-100 dark:bg-zinc-800 border border-transparent focus:border-zinc-400 dark:focus:border-zinc-600 focus:bg-white dark:focus:bg-zinc-900 text-sm outline-none transition">
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <button onclick="openTrackModal()" class="p-2 sm:px-3 sm:py-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800 text-sm font-medium inline-flex items-center gap-1.5 transition" title="Track Order">
+                    <i data-lucide="package-search" class="w-4 h-4"></i>
+                    <span class="hidden lg:inline">Track</span>
+                </button>
+                <button onclick="openTradeInModal()" class="p-2 sm:px-3 sm:py-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800 text-sm font-medium inline-flex items-center gap-1.5 transition" title="Trade-In">
+                    <i data-lucide="repeat" class="w-4 h-4"></i>
+                    <span class="hidden lg:inline">Trade-In</span>
+                </button>
+                <button onclick="toggleTheme()" class="p-2 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800 transition" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+                    <i data-lucide="moon" id="themeIconMoon" class="w-4 h-4"></i>
+                    <i data-lucide="sun" id="themeIconSun" class="w-4 h-4 hidden"></i>
+                </button>
+                <button onclick="openCartDrawer()" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 hover:opacity-90 text-sm font-semibold transition">
+                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Cart</span>
+                    <span id="cartCountBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-blue-600 text-white text-[11px] font-bold">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Search -->
+        <div class="md:hidden px-4 pb-3">
+            <div class="relative w-full">
+                <i data-lucide="search" class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                <input type="text" id="searchInputMobile" oninput="handleSearch(this.value)" placeholder="Search iPhone, storage, accessories..."
+                    class="w-full pl-10 pr-4 py-2 rounded-full bg-zinc-100 dark:bg-zinc-800 border border-transparent focus:border-zinc-400 text-sm outline-none transition">
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Storefront Content -->
+    <main class="max-w-7xl mx-auto px-4 py-6 sm:py-8 space-y-8">
+
+        <!-- Hero Banner -->
+        <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-zinc-900 via-zinc-900 to-zinc-800 text-white p-6 sm:p-10 lg:p-12 shadow-lg">
+            <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-blue-600/20 blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-zinc-200 text-xs font-medium backdrop-blur">
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+                        Trusted Apple Retailer • Mohipal Plaza, Feni
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+                        Authentic iPhones &amp; Accessories at Honest Prices.
+                    </h1>
+                    <p class="text-zinc-300 text-sm sm:text-base max-w-xl leading-relaxed">
+                        Shop Brand New &amp; carefully verified Used iPhones with clear battery health, warranty, 6-month EMI calculation, and same-day Feni delivery or courier nationwide.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <a href="#catalog" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-zinc-900 font-semibold text-sm hover:bg-zinc-100 transition">
+                            Shop Now
+                            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                        </a>
+                        <button onclick="openEMIModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition">
+                            <i data-lucide="calculator" class="w-4 h-4"></i>
+                            EMI Calculator
+                        </button>
+                        <button onclick="openTradeInModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition">
+                            <i data-lucide="repeat" class="w-4 h-4"></i>
+                            Exchange Phone
+                        </button>
+                    </div>
+                </div>
+                <div class="lg:col-span-5">
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-5 backdrop-blur-sm space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Store Highlights</span>
+                            <span class="text-xs font-semibold text-emerald-400">Shop #162</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+                            <div class="p-3 rounded-xl bg-white/5">
+                                <div class="text-zinc-400 text-xs">Pickup &amp; Delivery</div>
+                                <div class="font-semibold mt-0.5">Feni &amp; All BD</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5">
+                                <div class="text-zinc-400 text-xs">bKash Merchant</div>
+                                <div class="font-semibold mt-0.5">01351512487</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5">
+                                <div class="text-zinc-400 text-xs">Promo Code</div>
+                                <div class="font-semibold mt-0.5 text-amber-300">APPLEPLAY500</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5">
+                                <div class="text-zinc-400 text-xs">Open Hours</div>
+                                <div class="font-semibold mt-0.5">10 AM – 9 PM</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-xs text-zinc-400 pt-1">
+                            <span>Closed on Fridays</span>
+                            <a href="https://wa.me/8801351512487" target="_blank" rel="noopener" class="text-emerald-400 hover:underline font-medium">Chat on WhatsApp →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalog Section -->
+        <section id="catalog" class="space-y-5">
+            <!-- Category Pills & Sort -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" id="categoryPills">
+                    <button onclick="setCategory('All')" data-cat="All" class="cat-pill px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 transition">All Products</button>
+                    <button onclick="setCategory('Used iPhone')" data-cat="Used iPhone" class="cat-pill px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 transition">Used iPhone</button>
+                    <button onclick="setCategory('Brand New')" data-cat="Brand New" class="cat-pill px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 transition">Brand New</button>
+                    <button onclick="setCategory('Accessories')" data-cat="Accessories" class="cat-pill px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 transition">Accessories</button>
+                </div>
+
+                <div class="flex items-center gap-2 shrink-0">
+                    <span id="productCountLabel" class="text-xs font-medium text-zinc-500 dark:text-zinc-400 mr-1"></span>
+                    <select id="sortSelect" onchange="renderProducts()" class="px-3.5 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-sm font-medium outline-none focus:border-zinc-400">
+                        <option value="featured">Sort: Featured</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="bh-desc">Battery Health: Highest</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+                <!-- Populated by JavaScript -->
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="emptyState" class="modal-hidden text-center py-16 bg-white dark:bg-zinc-900 rounded-3xl border border-zinc-200 dark:border-zinc-800">
+                <i data-lucide="search-x" class="w-10 h-10 mx-auto text-zinc-400 mb-3"></i>
+                <h3 class="font-bold text-lg">No products found</h3>
+                <p class="text-sm text-zinc-500 mt-1">Try another search keyword or switch categories.</p>
+                <button onclick="resetFilters()" class="mt-4 px-5 py-2 rounded-full bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 text-sm font-semibold">Reset Filters</button>
+            </div>
+        </section>
+
+        <!-- Trust Strip -->
+        <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 pt-4">
+            <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-4 flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400">
+                    <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <div class="font-bold text-sm">100% Authentic</div>
+                    <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Checked &amp; verified devices</div>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-4 flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400">
+                    <i data-lucide="truck" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <div class="font-bold text-sm">Fast Delivery</div>
+                    <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Feni Sadar &amp; All BD Courier</div>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-4 flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-600 dark:text-amber-400">
+                    <i data-lucide="shield" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <div class="font-bold text-sm">Shop Warranty</div>
+                    <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Clear service &amp; replacement</div>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-4 flex items-start gap-3">
+                <div class="p-2 rounded-xl bg-purple-50 dark:bg-purple-950/50 text-purple-600 dark:text-purple-400">
+                    <i data-lucide="wallet" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <div class="font-bold text-sm">bKash / COD</div>
+                    <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Merchant: 01351512487</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-14 bg-zinc-900 text-zinc-300 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="space-y-3 md:col-span-1">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl bg-black border border-zinc-700 flex items-center justify-center">
+                        <svg viewBox="0 0 120 120" class="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M62 28 C62 16, 73 10, 79 10 C79 21, 70 29, 62 28 Z" fill="#FFFFFF"/>
+                            <path d="M26 48 C27 32, 41 25, 53 31 C57 33, 63 33, 67 31 C79 25, 93 32, 94 48" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+                            <path d="M28 74 C33 93, 44 106, 54 103 C58 101, 62 101, 66 103 C76 106, 87 93, 92 74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+                            <text x="60" y="66" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="18" letter-spacing="-0.5">Apple Play</text>
+                        </svg>
+                    </div>
+                    <span class="font-extrabold text-white text-lg">Apple Play</span>
+                </div>
+                <p class="text-sm text-zinc-400 leading-relaxed">
+                    Shop No-162, 1st Floor, Mohipal Plaza, Feni, Bangladesh. Your trusted destination for Brand New &amp; Used iPhones and genuine Apple accessories.
+                </p>
+                <div class="flex items-center gap-3 pt-1">
+                    <a href="https://www.facebook.com/share/1FW2oghpZr/?mibextid=wwXIfr" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold text-white transition">Facebook</a>
+                    <a href="https://www.tiktok.com/@appleplay0.1" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold text-white transition">TikTok @appleplay0.1</a>
+                </div>
+            </div>
+
+            <div class="space-y-2.5 text-sm">
+                <h4 class="font-bold text-white mb-3">Quick Links</h4>
+                <button onclick="setCategory('All'); window.scrollTo({top: 0, behavior: 'smooth'});" class="block hover:text-white transition">All Products</button>
+                <button onclick="openEMIModal()" class="block hover:text-white transition">EMI Calculator</button>
+                <button onclick="openTradeInModal()" class="block hover:text-white transition">Trade-In Estimator</button>
+                <button onclick="openTrackModal()" class="block hover:text-white transition">Track Order</button>
+            </div>
+
+            <div class="space-y-2.5 text-sm">
+                <h4 class="font-bold text-white mb-3">Contact &amp; Payment</h4>
+                <a href="tel:+8801351512487" class="block hover:text-white transition">Hotline: 01351512487</a>
+                <a href="https://wa.me/8801351512487" target="_blank" rel="noopener" class="block text-emerald-400 hover:text-emerald-300 transition">WhatsApp: 01351512487</a>
+                <div class="text-zinc-300">bKash Merchant: 01351512487</div>
+                <a href="mailto:appleplay2487@gmail.com" class="block hover:text-white transition">appleplay2487@gmail.com</a>
+            </div>
+
+            <div class="space-y-2.5 text-sm">
+                <h4 class="font-bold text-white mb-3">Store Hours</h4>
+                <div class="text-zinc-300">Saturday – Thursday</div>
+                <div class="font-semibold text-white">10:00 AM – 9:00 PM</div>
+                <div class="text-rose-400 font-semibold">সাপ্তাহিক বন্ধ: শুক্রবার (Friday Closed)</div>
+            </div>
+        </div>
+        <div class="border-t border-zinc-800">
+            <div class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-500">
+                <span>&copy; 2026 Apple Play, Mohipal Plaza, Feni. All rights reserved.</span>
+                <button onclick="openAdminAuth()" class="text-zinc-600 hover:text-zinc-300 transition font-medium">Store Admin</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/8801351512487" target="_blank" rel="noopener"
+        class="fixed bottom-5 right-5 z-30 w-13 h-13 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition transform hover:scale-105"
+        aria-label="Chat on WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="modal-hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] px-5 py-2.5 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-sm font-semibold shadow-2xl"></div>
+
+    <!-- ==================== MODALS & DRAWERS (ALL STRICTLY HIDDEN BY DEFAULT) ==================== -->
+
+    <!-- 1. Product Details Modal -->
+    <div id="detailsModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('detailsModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-2xl rounded-3xl shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+            <div class="flex items-center justify-between px-5 py-3.5 border-b border-zinc-200 dark:border-zinc-800">
+                <h3 class="font-bold text-base">Product Details</h3>
+                <button onclick="closeModal('detailsModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div id="detailsContent" class="p-5 overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- 2. Shopping Cart Drawer -->
+    <div id="cartDrawer" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex justify-end" onclick="if(event.target===this) closeModal('cartDrawer')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-md h-full shadow-2xl flex flex-col">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
+                <div class="flex items-center gap-2 font-bold text-base">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    Shopping Cart
+                </div>
+                <button onclick="closeModal('cartDrawer')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div id="cartItemsList" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+            <div class="p-5 border-t border-zinc-200 dark:border-zinc-800 space-y-3 bg-zinc-50 dark:bg-zinc-950/60">
+                <div class="flex gap-2">
+                    <input type="text" id="couponInput" placeholder="Coupon (APPLEPLAY500 / FENI1000)" class="flex-1 px-3 py-2 rounded-xl bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-xs font-medium uppercase outline-none">
+                    <button onclick="applyCoupon()" class="px-4 py-2 rounded-xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 text-xs font-semibold">Apply</button>
+                </div>
+                <div id="couponAppliedBadge" class="modal-hidden text-xs font-semibold text-emerald-600 dark:text-emerald-400"></div>
+                <div class="space-y-1 text-sm">
+                    <div class="flex justify-between text-zinc-500"><span>Subtotal</span><span id="cartSubtotal">৳0</span></div>
+                    <div class="flex justify-between text-emerald-600 dark:text-emerald-400"><span>Discount</span><span id="cartDiscount">-৳0</span></div>
+                    <div class="flex justify-between font-bold text-base pt-1 border-t border-zinc-200 dark:border-zinc-800"><span>Total</span><span id="cartTotal">৳0</span></div>
+                </div>
+                <button onclick="openCheckoutModal()" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Checkout Modal (Name & Phone ONLY appear here) -->
+    <div id="checkoutModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('checkoutModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
+                <h3 class="font-bold text-base">Checkout — Apple Play</h3>
+                <button onclick="closeModal('checkoutModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <form id="checkoutForm" onsubmit="placeOrder(event)" class="p-5 overflow-y-auto space-y-4 text-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-semibold mb-1 text-xs">Full Name *</label>
+                        <input type="text" id="chkName" required minlength="2" placeholder="Your full name" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-xs">Phone Number (11 digits) *</label>
+                        <input type="tel" id="chkPhone" required pattern="01[3-9][0-9]{8}" maxlength="11" placeholder="01XXXXXXXXX" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none focus:border-blue-500">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1 text-xs">Delivery Address *</label>
+                    <textarea id="chkAddress" required rows="2" placeholder="House, Road, Area, District" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none focus:border-blue-500"></textarea>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1.5 text-xs">Delivery Method</label>
+                    <div class="grid grid-cols-1 gap-2">
+                        <label class="flex items-center justify-between p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-700 cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800/60">
+                            <span class="flex items-center gap-2"><input type="radio" name="deliveryMethod" value="Shop Pickup - Free" data-fee="0" checked onchange="updateCheckoutSummary()"> Shop Pickup (Mohipal Plaza)</span>
+                            <span class="font-bold text-emerald-600">Free</span>
+                        </label>
+                        <label class="flex items-center justify-between p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-700 cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800/60">
+                            <span class="flex items-center gap-2"><input type="radio" name="deliveryMethod" value="Feni Sadar Delivery" data-fee="60" onchange="updateCheckoutSummary()"> Feni Sadar Delivery</span>
+                            <span class="font-bold">৳60</span>
+                        </label>
+                        <label class="flex items-center justify-between p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-700 cursor-pointer hover:bg-zinc-50 dark:hover:bg-zinc-800/60">
+                            <span class="flex items-center gap-2"><input type="radio" name="deliveryMethod" value="Outside Feni Courier" data-fee="150" onchange="updateCheckoutSummary()"> Outside Feni Courier</span>
+                            <span class="font-bold">৳150</span>
+                        </label>
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-semibold mb-1 text-xs">Payment Method</label>
+                    <select id="chkPayment" onchange="togglePaymentFields()" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                        <option value="bKash Merchant">bKash Merchant (01351512487)</option>
+                        <option value="Nagad">Nagad (01351512487)</option>
+                    </select>
+                </div>
+                <div id="bkashInfoBox" class="modal-hidden p-3 rounded-xl bg-pink-50 dark:bg-pink-950/30 border border-pink-200 dark:border-pink-800/50 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold text-pink-700 dark:text-pink-300">bKash Merchant / Nagad Number:</span>
+                        <button type="button" onclick="copyBkashNumber()" class="px-2.5 py-1 rounded-lg bg-pink-600 text-white text-xs font-semibold hover:bg-pink-700">Copy</button>
+                    </div>
+                    <div class="font-extrabold text-base text-pink-700 dark:text-pink-300 tracking-wide">01351512487</div>
+                </div>
+                <div id="trxWrap" class="modal-hidden">
+                    <label class="block font-semibold mb-1 text-xs">Transaction ID (TrxID) *</label>
+                    <input type="text" id="chkTrxId" placeholder="e.g. BL94X2K7QP" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 uppercase outline-none">
+                </div>
+                <div class="p-3 rounded-xl bg-zinc-100 dark:bg-zinc-800 flex items-center justify-between font-bold text-base">
+                    <span>Payable Total</span>
+                    <span id="chkPayableTotal">৳0</span>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 font-bold text-sm hover:opacity-90 transition">
+                    Confirm Order
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 4. Printable Invoice / Cash Memo Modal -->
+    <div id="invoiceModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('invoiceModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+            <div class="no-print flex items-center justify-between px-5 py-3.5 border-b border-zinc-200 dark:border-zinc-800">
+                <h3 class="font-bold text-base text-emerald-600 dark:text-emerald-400">Order Confirmed!</h3>
+                <button onclick="closeModal('invoiceModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div id="invoicePrintArea" class="p-6 overflow-y-auto space-y-4 text-sm"></div>
+            <div class="no-print p-4 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap gap-2">
+                <button onclick="window.print()" class="flex-1 py-2.5 px-4 rounded-xl bg-zinc-100 dark:bg-zinc-800 font-semibold text-sm inline-flex items-center justify-center gap-1.5">
+                    <i data-lucide="printer" class="w-4 h-4"></i> Print Memo
+                </button>
+                <a id="invoiceWhatsAppBtn" href="#" target="_blank" rel="noopener" class="flex-1 py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-semibold text-sm inline-flex items-center justify-center gap-1.5">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Send on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Order Tracking Modal -->
+    <div id="trackModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('trackModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-md rounded-3xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
+                <h3 class="font-bold text-base">Track Your Order</h3>
+                <button onclick="closeModal('trackModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="p-5 space-y-4">
+                <div class="flex gap-2">
+                    <input type="text" id="trackInput" placeholder="Enter Order ID (e.g. AP-2026-1234)" class="flex-1 px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-sm outline-none">
+                    <button onclick="searchOrder()" class="px-4 py-2 rounded-xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 text-sm font-semibold">Track</button>
+                </div>
+                <div id="trackResult" class="text-sm"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. EMI Calculator Modal -->
+    <div id="emiModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('emiModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-md rounded-3xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
+                <h3 class="font-bold text-base">6-Month EMI Calculator</h3>
+                <button onclick="closeModal('emiModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="p-5 space-y-4 text-sm">
+                <div>
+                    <label class="block text-xs font-semibold mb-1">Select Product</label>
+                    <select id="emiProductSelect" onchange="calculateEMI()" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none"></select>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold mb-1">Down Payment (৳)</label>
+                    <input type="number" id="emiDownPayment" value="15000" min="0" step="1000" oninput="calculateEMI()" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none">
+                </div>
+                <div id="emiResult" class="p-4 rounded-2xl bg-zinc-100 dark:bg-zinc-800 space-y-1.5"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Trade-In Estimator Modal -->
+    <div id="tradeInModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('tradeInModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-md rounded-3xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
+                <h3 class="font-bold text-base">Trade-In / Exchange Estimator</h3>
+                <button onclick="closeModal('tradeInModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="p-5 space-y-3 text-sm">
+                <div>
+                    <label class="block text-xs font-semibold mb-1">Your Current iPhone</label>
+                    <select id="tiModel" onchange="calculateTradeIn()" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <option value="22000">iPhone 11</option>
+                        <option value="32000">iPhone 12</option>
+                        <option value="44000">iPhone 13</option>
+                        <option value="58000">iPhone 13 Pro</option>
+                        <option value="65000">iPhone 14 Pro</option>
+                        <option value="78000">iPhone 15 Pro</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold mb-1">Condition</label>
+                    <select id="tiCondition" onchange="calculateTradeIn()" class="w-full px-3 py-2 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <option value="1">Fresh &amp; Full Box (100%)</option>
+                        <option value="0.9">Good Condition (90%)</option>
+                        <option value="0.78">Minor Scratches / Used (78%)</option>
+                    </select>
+                </div>
+                <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/50 text-center">
+                    <div class="text-xs text-zinc-500 dark:text-zinc-400">Estimated Exchange Value</div>
+                    <div id="tiValue" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">৳0</div>
+                </div>
+                <a id="tiWhatsAppBtn" href="https://wa.me/8801351512487" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-semibold text-sm flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Send Quote on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. Store Admin PIN Login Modal -->
+    <div id="adminAuthModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('adminAuthModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-xs rounded-3xl shadow-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="font-bold text-base">Store Admin Login</h3>
+                <button onclick="closeModal('adminAuthModal')" class="p-1 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-4 h-4"></i></button>
+            </div>
+            <input type="password" id="adminPinInput" maxlength="4" placeholder="Enter 4-digit PIN" class="w-full px-4 py-2.5 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-center text-lg tracking-widest outline-none">
+            <button onclick="verifyAdminPin()" class="w-full py-2.5 rounded-xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 font-bold text-sm">Unlock Panel</button>
+        </div>
+    </div>
+
+    <!-- 9. Store Admin Panel Modal -->
+    <div id="adminPanelModal" class="modal-hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('adminPanelModal')">
+        <div class="bg-white dark:bg-zinc-900 w-full max-w-4xl rounded-3xl shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-zinc-200 dark:border-zinc-800">
+                <div class="flex items-center gap-3">
+                    <h3 class="font-bold text-base">Apple Play — Store Admin</h3>
+                    <div class="flex gap-1 bg-zinc-100 dark:bg-zinc-800 p-1 rounded-xl text-xs font-semibold">
+                        <button onclick="switchAdminTab('products')" id="tabAdminProducts" class="px-3 py-1 rounded-lg bg-white dark:bg-zinc-900 shadow-sm">Products</button>
+                        <button onclick="switchAdminTab('orders')" id="tabAdminOrders" class="px-3 py-1 rounded-lg">Orders</button>
+                    </div>
+                </div>
+                <button onclick="closeModal('adminPanelModal')" class="p-1.5 rounded-full hover:bg-zinc-100 dark:hover:bg-zinc-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="p-5 overflow-y-auto space-y-4">
+                <!-- Products Tab -->
+                <div id="adminProductsView" class="space-y-4">
+                    <form id="adminProductForm" onsubmit="saveAdminProduct(event)" class="p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200 dark:border-zinc-700 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                        <input type="hidden" id="apId">
+                        <input type="text" id="apName" required placeholder="Model Name (e.g. iPhone 15 Pro)" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <select id="apCategory" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none">
+                            <option value="Used iPhone">Used iPhone</option>
+                            <option value="Brand New">Brand New</option>
+                            <option value="Accessories">Accessories</option>
+                        </select>
+                        <input type="number" id="apPrice" required min="1" placeholder="Price (৳)" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <input type="text" id="apStorage" placeholder="Storage (e.g. 256GB)" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <input type="number" id="apBH" min="0" max="100" placeholder="Battery Health %" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <input type="number" id="apStock" required min="0" value="3" placeholder="Stock Qty" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none">
+                        <input type="text" id="apCondition" placeholder="Condition (e.g. Fresh / Full Box)" class="px-3 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 outline-none sm:col-span-2">
+                        <button type="submit" class="px-4 py-2 rounded-xl bg-blue-600 text-white font-bold">Save Product</button>
+                    </form>
+                    <div id="adminProductsList" class="space-y-2 text-xs"></div>
+                </div>
+                <!-- Orders Tab -->
+                <div id="adminOrdersView" class="modal-hidden space-y-2 text-xs"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== APPLICATION SCRIPT ==================== -->
+    <script>
+        const KEYS = {
+            products: 'appleplay_products_v3',
+            orders: 'appleplay_orders_v3',
+            cart: 'appleplay_cart_v3',
+            theme: 'appleplay_theme_v3'
+        };
+
+        const DEFAULT_PRODUCTS = [
+            { id: 'ap-16pm', name: 'iPhone 16 Pro Max', category: 'Brand New', price: 158000, oldPrice: 165000, storage: '256GB', variant: 'ZP/A', bh: 100, condition: 'Brand New Intact', warranty: '1 Year Official', stock: 4, badge: 'New' },
+            { id: 'ap-15pm', name: 'iPhone 15 Pro Max', category: 'Used iPhone', price: 118000, oldPrice: 124000, storage: '256GB', variant: 'LL/A', bh: 94, condition: 'Full Box • Mint', warranty: '7 Days Replace', stock: 3, badge: 'Hot' },
+            { id: 'ap-15p', name: 'iPhone 15 Pro', category: 'Used iPhone', price: 96000, oldPrice: 102000, storage: '128GB', variant: 'LL/A', bh: 92, condition: 'Fresh • Cash Memo', warranty: '7 Days Replace', stock: 5, badge: 'Popular' },
+            { id: 'ap-14pm', name: 'iPhone 14 Pro Max', category: 'Used iPhone', price: 89000, oldPrice: 94000, storage: '256GB', variant: 'ZP/A', bh: 89, condition: 'Full Box • Authentic', warranty: '7 Days Replace', stock: 4, badge: '' },
+            { id: 'ap-13p', name: 'iPhone 13 Pro', category: 'Used iPhone', price: 66000, oldPrice: 70000, storage: '128GB', variant: 'LL/A', bh: 88, condition: 'Fresh Condition', warranty: '7 Days Replace', stock: 6, badge: '' },
+            { id: 'ap-13', name: 'iPhone 13', category: 'Used iPhone', price: 48500, oldPrice: 52000, storage: '128GB', variant: 'J/A', bh: 87, condition: 'Neat & Clean', warranty: '7 Days Replace', stock: 5, badge: 'Best Value' },
+            { id: 'ap-airpods-p2', name: 'AirPods Pro (2nd Gen)', category: 'Accessories', price: 25500, oldPrice: 28000, storage: 'USB-C', variant: 'Original', bh: 100, condition: 'Brand New Sealed', warranty: '6 Months', stock: 8, badge: 'Accessory' },
+            { id: 'ap-20w', name: 'Apple 20W USB-C Adapter', category: 'Accessories', price: 2450, oldPrice: 2800, storage: '20W', variant: 'Original', bh: 100, condition: 'Brand New', warranty: '6 Months', stock: 15, badge: '' }
+        ];
+
+        const COUPONS = {
+            'APPLEPLAY500': 500,
+            'FENI1000': 1000
+        };
+
+        const state = {
+            products: [],
+            orders: [],
+            cart: [],
+            category: 'All',
+            search: '',
+            appliedCoupon: null
+        };
+
+        function formatBDT(n) {
+            return '৳' + Number(n || 0).toLocaleString('en-BD');
+        }
+
+        function loadState() {
+            try {
+                const p = JSON.parse(localStorage.getItem(KEYS.products) || 'null');
+                state.products = Array.isArray(p) && p.length ? p : [...DEFAULT_PRODUCTS];
+                state.orders = JSON.parse(localStorage.getItem(KEYS.orders) || '[]');
+                state.cart = JSON.parse(localStorage.getItem(KEYS.cart) || '[]');
+                if (localStorage.getItem(KEYS.theme) === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (err) {
+                state.products = [...DEFAULT_PRODUCTS];
+                state.orders = [];
+                state.cart = [];
+            }
+            syncThemeIcons();
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(KEYS.products, JSON.stringify(state.products));
+                localStorage.setItem(KEYS.orders, JSON.stringify(state.orders));
+                localStorage.setItem(KEYS.cart, JSON.stringify(state.cart));
+            } catch (err) {
+                toast('Could not save data in browser storage.');
+            }
+        }
+
+        function toast(msg) {
+            const el = document.getElementById('toast');
+            if (!el) return;
+            el.textContent = msg;
+            el.classList.remove('modal-hidden');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => el.classList.add('modal-hidden'), 2600);
+        }
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.remove('modal-hidden');
+            document.body.classList.add('overflow-hidden');
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.add('modal-hidden');
+            const ids = ['detailsModal', 'cartDrawer', 'checkoutModal', 'invoiceModal', 'trackModal', 'emiModal', 'tradeInModal', 'adminAuthModal', 'adminPanelModal'];
+            const anyOpen = ids.some(mid => !document.getElementById(mid)?.classList.contains('modal-hidden'));
+            if (!anyOpen) document.body.classList.remove('overflow-hidden');
+        }
+
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem(KEYS.theme, isDark ? 'dark' : 'light'); } catch (e) {}
+            syncThemeIcons();
+        }
+
+        function syncThemeIcons() {
+            const isDark = document.documentElement.classList.contains('dark');
+            document.getElementById('themeIconMoon')?.classList.toggle('hidden', isDark);
+            document.getElementById('themeIconSun')?.classList.toggle('hidden', !isDark);
+        }
+
+        function updateLiveShopStatus() {
+            const badge = document.getElementById('liveShopStatus');
+            if (!badge) return;
+            const now = new Date();
+            const bst = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Dhaka' }));
+            const day = bst.getDay(); // 5 = Friday
+            const hour = bst.getHours();
+            const isOpen = (day !== 5) && (hour >= 10 && hour < 21);
+            if (isOpen) {
+                badge.className = 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/20 text-emerald-300';
+                badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Open Now';
+            } else {
+                badge.className = 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-rose-500/20 text-rose-300';
+                badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span> ' + (day === 5 ? 'Closed (Friday)' : 'Closed Now');
+            }
+        }
+
+        function productSVG(cat) {
+            if (cat === 'Accessories') {
+                return `<svg viewBox="0 0 120 120" class="w-20 h-20 text-zinc-700 dark:text-zinc-300" fill="none" stroke="currentColor" stroke-width="3">
+                    <rect x="30" y="34" width="60" height="52" rx="18"/>
+                    <line x1="30" y1="54" x2="90" y2="54"/>
+                    <rect x="48" y="48" width="24" height="5" rx="2.5" fill="currentColor" stroke="none"/>
+                </svg>`;
+            }
+            return `<svg viewBox="0 0 120 140" class="w-20 h-24 text-zinc-800 dark:text-zinc-200" fill="none" stroke="currentColor" stroke-width="3">
+                <rect x="28" y="10" width="64" height="120" rx="14"/>
+                <rect x="38" y="20" width="24" height="24" rx="6"/>
+                <circle cx="44" cy="26" r="3" fill="currentColor"/>
+                <circle cx="55" cy="26" r="3" fill="currentColor"/>
+                <circle cx="44" cy="37" r="3" fill="currentColor"/>
+                <line x1="48" y1="120" x2="72" y2="120" stroke-linecap="round"/>
+            </svg>`;
+        }
+
+        function setCategory(cat) {
+            state.category = cat;
+            document.querySelectorAll('.cat-pill').forEach(btn => {
+                const active = btn.dataset.cat === cat;
+                btn.className = active
+                    ? 'cat-pill px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 transition'
+                    : 'cat-pill px-4 py-2 rounded-full text-sm font-semibold whitespace-nowrap bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 transition';
+            });
+            renderProducts();
+        }
+
+        function handleSearch(val) {
+            state.search = (val || '').trim().toLowerCase();
+            renderProducts();
+        }
+
+        function resetFilters() {
+            state.search = '';
+            document.getElementById('searchInput').value = '';
+            document.getElementById('searchInputMobile').value = '';
+            setCategory('All');
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('productGrid');
+            const empty = document.getElementById('emptyState');
+            const countLabel = document.getElementById('productCountLabel');
+            const sort = document.getElementById('sortSelect').value;
+
+            let list = state.products.filter(p => {
+                const matchCat = state.category === 'All' || p.category === state.category;
+                const matchSearch = !state.search ||
+                    p.name.toLowerCase().includes(state.search) ||
+                    (p.storage || '').toLowerCase().includes(state.search) ||
+                    (p.category || '').toLowerCase().includes(state.search);
+                return matchCat && matchSearch;
+            });
+
+            if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+            if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+            if (sort === 'bh-desc') list.sort((a, b) => (b.bh || 0) - (a.bh || 0));
+
+            countLabel.textContent = `${list.length} items`;
+
+            if (!list.length) {
+                grid.innerHTML = '';
+                empty.classList.remove('modal-hidden');
+                return;
+            }
+            empty.classList.add('modal-hidden');
+
+            grid.innerHTML = list.map(p => {
+                const out = Number(p.stock) <= 0;
+                return `
+                <div class="group bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl overflow-hidden flex flex-col hover:shadow-lg transition">
+                    <button onclick="openProductDetails('${p.id}')" class="relative bg-zinc-100 dark:bg-zinc-800/70 h-44 sm:h-48 flex items-center justify-center p-4">
+                        ${p.badge ? `<span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 text-[10px] font-bold">${p.badge}</span>` : ''}
+                        ${out ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-rose-600 text-white text-[10px] font-bold">Sold Out</span>` : ''}
+                        ${productSVG(p.category)}
+                    </button>
+                    <div class="p-3.5 sm:p-4 flex-1 flex flex-col justify-between gap-3">
+                        <div>
+                            <div class="text-[11px] font-semibold text-blue-600 dark:text-blue-400">${p.category}</div>
+                            <button onclick="openProductDetails('${p.id}')" class="text-left font-bold text-sm sm:text-base mt-0.5 line-clamp-1 hover:underline">${p.name}</button>
+                            <div class="text-[11px] text-zinc-500 dark:text-zinc-400 mt-1 flex flex-wrap gap-x-2 gap-y-0.5">
+                                <span>${p.storage || ''}</span>
+                                ${p.bh ? `<span>• BH ${p.bh}%</span>` : ''}
+                            </div>
+                        </div>
+                        <div class="space-y-2.5">
+                            <div class="flex items-baseline gap-2 flex-wrap">
+                                <span class="font-extrabold text-base sm:text-lg">${formatBDT(p.price)}</span>
+                                ${p.oldPrice ? `<span class="text-xs text-zinc-400 line-through">${formatBDT(p.oldPrice)}</span>` : ''}
+                            </div>
+                            <div class="flex gap-2">
+                                <button onclick="addToCart('${p.id}')" ${out ? 'disabled' : ''} class="flex-1 py-2 rounded-xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 text-xs font-bold hover:opacity-90 disabled:opacity-40 transition">
+                                    ${out ? 'Sold Out' : 'Add to Cart'}
+                                </button>
+                                <button onclick="openProductDetails('${p.id}')" class="px-2.5 py-2 rounded-xl border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition" aria-label="View details">
+                                    <i data-lucide="eye" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function openProductDetails(id) {
+            const p = state.products.find(x => x.id === id);
+            if (!p) return;
+            const out = Number(p.stock) <= 0;
+            const emi = Math.round((p.price * 0.7) / 6);
+            document.getElementById('detailsContent').innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+                    <div class="bg-zinc-100 dark:bg-zinc-800 rounded-2xl h-56 flex items-center justify-center">
+                        ${productSVG(p.category)}
+                    </div>
+                    <div class="space-y-3">
+                        <div class="text-xs font-semibold text-blue-600 dark:text-blue-400">${p.category} • ${p.variant || 'Original'}</div>
+                        <h2 class="text-2xl font-extrabold">${p.name}</h2>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-2xl font-extrabold">${formatBDT(p.price)}</span>
+                            ${p.oldPrice ? `<span class="text-sm text-zinc-400 line-through">${formatBDT(p.oldPrice)}</span>` : ''}
+                        </div>
+                        <div class="grid grid-cols-2 gap-2 text-xs pt-1">
+                            <div class="p-2.5 rounded-xl bg-zinc-50 dark:bg-zinc-800"><span class="text-zinc-500 block">Storage</span><strong>${p.storage || 'Standard'}</strong></div>
+                            <div class="p-2.5 rounded-xl bg-zinc-50 dark:bg-zinc-800"><span class="text-zinc-500 block">Battery Health</span><strong>${p.bh ? p.bh + '%' : 'N/A'}</strong></div>
+                            <div class="p-2.5 rounded-xl bg-zinc-50 dark:bg-zinc-800"><span class="text-zinc-500 block">Condition</span><strong>${p.condition || 'Verified'}</strong></div>
+                            <div class="p-2.5 rounded-xl bg-zinc-50 dark:bg-zinc-800"><span class="text-zinc-500 block">Warranty</span><strong>${p.warranty || 'Shop Warranty'}</strong></div>
+                        </div>
+                        <div class="text-xs text-zinc-500">Est. 6-mo EMI from <strong class="text-zinc-900 dark:text-white">${formatBDT(emi)}/mo</strong> (30% down)</div>
+                        <div class="flex gap-2 pt-2">
+                            <button onclick="addToCart('${p.id}'); closeModal('detailsModal'); openCartDrawer();" ${out ? 'disabled' : ''} class="flex-1 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm disabled:opacity-40">
+                                ${out ? 'Sold Out' : 'Buy Now'}
+                            </button>
+                            <button onclick="addToCart('${p.id}')" ${out ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 font-bold text-sm disabled:opacity-40">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>`;
+            openModal('detailsModal');
+        }
+
+        function addToCart(id) {
+            const p = state.products.find(x => x.id === id);
+            if (!p || Number(p.stock) <= 0) { toast('Item is out of stock'); return; }
+            const existing = state.cart.find(i => i.id === id);
+            if (existing) {
+                if (existing.qty >= p.stock) { toast('Max available stock reached'); return; }
+                existing.qty += 1;
+            } else {
+                state.cart.push({ id: p.id, name: p.name, price: p.price, storage: p.storage, qty: 1 });
+            }
+            saveState();
+            updateCartBadge();
+            toast(`${p.name} added to cart`);
+        }
+
+        function updateCartBadge() {
+            const totalQty = state.cart.reduce((s, i) => s + i.qty, 0);
+            document.getElementById('cartCountBadge').textContent = totalQty;
+        }
+
+        function openCartDrawer() {
+            renderCart();
+            openModal('cartDrawer');
+        }
+
+        function renderCart() {
+            const listEl = document.getElementById('cartItemsList');
+            if (!state.cart.length) {
+                listEl.innerHTML = `<div class="text-center py-12 text-zinc-500 text-sm">Your cart is empty. Add an iPhone or accessory to start!</div>`;
+            } else {
+                listEl.innerHTML = state.cart.map(item => `
+                    <div class="p-3 rounded-2xl bg-zinc-50 dark:bg-zinc-800 flex items-center justify-between gap-3">
+                        <div>
+                            <div class="font-bold text-sm">${item.name}</div>
+                            <div class="text-xs text-zinc-500">${item.storage || ''} • ${formatBDT(item.price)}</div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="changeQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 font-bold">-</button>
+                            <span class="text-sm font-bold w-4 text-center">${item.qty}</span>
+                            <button onclick="changeQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 font-bold">+</button>
+                        </div>
+                    </div>`).join('');
+            }
+            const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const discount = state.appliedCoupon ? Math.min(COUPONS[state.appliedCoupon] || 0, subtotal) : 0;
+            document.getElementById('cartSubtotal').textContent = formatBDT(subtotal);
+            document.getElementById('cartDiscount').textContent = '-' + formatBDT(discount);
+            document.getElementById('cartTotal').textContent = formatBDT(subtotal - discount);
+            const badge = document.getElementById('couponAppliedBadge');
+            if (state.appliedCoupon) {
+                badge.textContent = `Coupon ${state.appliedCoupon} applied (-${formatBDT(discount)})`;
+                badge.classList.remove('modal-hidden');
+            } else {
+                badge.classList.add('modal-hidden');
+            }
+        }
+
+        function changeQty(id, delta) {
+            const idx = state.cart.findIndex(i => i.id === id);
+            if (idx === -1) return;
+            state.cart[idx].qty += delta;
+            if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+            saveState();
+            updateCartBadge();
+            renderCart();
+        }
+
+        function applyCoupon() {
+            const code = document.getElementById('couponInput').value.trim().toUpperCase();
+            if (COUPONS[code]) {
+                state.appliedCoupon = code;
+                toast(`Coupon ${code} applied!`);
+            } else {
+                state.appliedCoupon = null;
+                toast('Invalid coupon code');
+            }
+            renderCart();
+        }
+
+        function openCheckoutModal() {
+            if (!state.cart.length) { toast('Your cart is empty'); return; }
+            closeModal('cartDrawer');
+            updateCheckoutSummary();
+            openModal('checkoutModal');
+        }
+
+        function togglePaymentFields() {
+            const method = document.getElementById('chkPayment').value;
+            const showTrx = method !== 'Cash on Delivery';
+            document.getElementById('bkashInfoBox').classList.toggle('modal-hidden', !showTrx);
+            document.getElementById('trxWrap').classList.toggle('modal-hidden', !showTrx);
+        }
+
+        function copyBkashNumber() {
+            const temp = document.createElement('input');
+            temp.value = '01351512487';
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            toast('Copied: 01351512487');
+        }
+
+        function updateCheckoutSummary() {
+            const radio = document.querySelector('input[name="deliveryMethod"]:checked');
+            const fee = Number(radio ? radio.dataset.fee : 0);
+            const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const discount = state.appliedCoupon ? Math.min(COUPONS[state.appliedCoupon] || 0, subtotal) : 0;
+            document.getElementById('chkPayableTotal').textContent = formatBDT(subtotal - discount + fee);
+        }
+
+        function placeOrder(e) {
+            e.preventDefault();
+            if (!state.cart.length) { toast('Your cart is empty'); return; }
+            const name = document.getElementById('chkName').value.trim();
+            const phone = document.getElementById('chkPhone').value.trim().replace(/\s+/g, '');
+            const address = document.getElementById('chkAddress').value.trim();
+            const paymentMethod = document.getElementById('chkPayment').value;
+            const trxId = document.getElementById('chkTrxId').value.trim().toUpperCase();
+
+            if (name.length < 2) { toast('Please enter your full name'); return; }
+            if (!/^01[3-9][0-9]{8}$/.test(phone)) { toast('Enter a valid 11-digit BD phone number'); return; }
+            if (!address) { toast('Please enter your delivery address'); return; }
+            if (paymentMethod !== 'Cash on Delivery' && !trxId) { toast(`Please enter ${paymentMethod} TrxID`); return; }
+
+            const radio = document.querySelector('input[name="deliveryMethod"]:checked');
+            const fee = Number(radio ? radio.dataset.fee : 0);
+            const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const discount = state.appliedCoupon ? Math.min(COUPONS[state.appliedCoupon] || 0, subtotal) : 0;
+
+            const order = {
+                orderId: 'AP-2026-' + Math.floor(1000 + Math.random() * 9000),
+                date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }),
+                name,
+                phone,
+                address,
+                deliveryMethod: radio ? radio.value : 'Shop Pickup - Free',
+                fee,
+                paymentMethod,
+                trxId: trxId || 'N/A',
+                items: [...state.cart],
+                subtotal,
+                discount,
+                total: subtotal - discount + fee,
+                status: 'Pending'
+            };
+
+            order.items.forEach(item => {
+                const p = state.products.find(x => x.id === item.id);
+                if (p) p.stock = Math.max(0, Number(p.stock) - item.qty);
+            });
+
+            state.orders.unshift(order);
+            state.cart = [];
+            state.appliedCoupon = null;
+            saveState();
+            updateCartBadge();
+            renderProducts();
+            closeModal('checkoutModal');
+            document.getElementById('checkoutForm').reset();
+            togglePaymentFields();
+            toast(`Order ${order.orderId} confirmed!`);
+            showInvoice(order);
+        }
+
+        function showInvoice(order) {
+            const area = document.getElementById('invoicePrintArea');
+            area.innerHTML = `
+                <div class="flex items-start justify-between border-b border-zinc-200 dark:border-zinc-700 pb-3">
+                    <div>
+                        <div class="font-extrabold text-xl">Apple Play</div>
+                        <div class="text-xs text-zinc-500">Shop No-162, 1st Floor, Mohipal Plaza, Feni</div>
+                        <div class="text-xs text-zinc-500">Hotline: 01351512487 | appleplay2487@gmail.com</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="font-bold text-sm">${order.orderId}</div>
+                        <div class="text-xs text-zinc-500">${order.date}</div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-2 text-xs">
+                    <div><span class="text-zinc-500 block">Customer</span><strong>${order.name}</strong><br>${order.phone}</div>
+                    <div><span class="text-zinc-500 block">Delivery</span><strong>${order.deliveryMethod}</strong><br>${order.address}</div>
+                </div>
+                <div class="border-t border-b border-zinc-200 dark:border-zinc-700 py-2 space-y-1">
+                    ${order.items.map(i => `<div class="flex justify-between text-xs"><span>${i.name} × ${i.qty}</span><strong>${formatBDT(i.price * i.qty)}</strong></div>`).join('')}
+                </div>
+                <div class="space-y-1 text-xs">
+                    <div class="flex justify-between"><span>Payment</span><strong>${order.paymentMethod} ${order.trxId !== 'N/A' ? `(${order.trxId})` : ''}</strong></div>
+                    <div class="flex justify-between"><span>Discount</span><span>-${formatBDT(order.discount)}</span></div>
+                    <div class="flex justify-between"><span>Delivery Fee</span><span>${formatBDT(order.fee)}</span></div>
+                    <div class="flex justify-between font-extrabold text-base pt-1 border-t border-zinc-200 dark:border-zinc-700"><span>Total</span><span>${formatBDT(order.total)}</span></div>
+                </div>`;
+            const waText = encodeURIComponent(
+                `Hello Apple Play! I placed an order.\nOrder ID: ${order.orderId}\nName: ${order.name}\nPhone: ${order.phone}\nItems: ${order.items.map(i => `${i.name} x${i.qty}`).join(', ')}\nTotal: ${formatBDT(order.total)}\nPayment: ${order.paymentMethod} (${order.trxId})\nDelivery: ${order.deliveryMethod}`
+            );
+            document.getElementById('invoiceWhatsAppBtn').href = `https://wa.me/8801351512487?text=${waText}`;
+            openModal('invoiceModal');
+        }
+
+        function openTrackModal() {
+            document.getElementById('trackResult').innerHTML = '';
+            openModal('trackModal');
+        }
+
+        function searchOrder() {
+            const q = document.getElementById('trackInput').value.trim().toUpperCase();
+            const found = state.orders.find(o => o.orderId.toUpperCase() === q);
+            const res = document.getElementById('trackResult');
+            if (!found) {
+                res.innerHTML = `<div class="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/30 text-rose-600 dark:text-rose-400">No order found with ID <strong>${q || '(empty)'}</strong>.</div>`;
+                return;
+            }
+            res.innerHTML = `
+                <div class="p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-800 space-y-1.5">
+                    <div class="flex justify-between"><strong>${found.orderId}</strong><span class="px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300 text-xs font-bold">${found.status}</span></div>
+                    <div class="text-xs text-zinc-500">${found.name} • ${found.date}</div>
+                    <div class="font-bold pt-1">Total: ${formatBDT(found.total)}</div>
+                </div>`;
+        }
+
+        function openEMIModal() {
+            const sel = document.getElementById('emiProductSelect');
+            sel.innerHTML = state.products.filter(p => p.category !== 'Accessories').map(p => `<option value="${p.price}">${p.name} (${formatBDT(p.price)})</option>`).join('');
+            calculateEMI();
+            openModal('emiModal');
+        }
+
+        function calculateEMI() {
+            const price = Number(document.getElementById('emiProductSelect').value || 0);
+            const down = Math.min(price, Number(document.getElementById('emiDownPayment').value || 0));
+            const remaining = Math.max(0, price - down);
+            const monthly = Math.round(remaining / 6);
+            document.getElementById('emiResult').innerHTML = `
+                <div class="flex justify-between text-xs"><span class="text-zinc-500">Product Price</span><strong>${formatBDT(price)}</strong></div>
+                <div class="flex justify-between text-xs"><span class="text-zinc-500">Down Payment</span><strong>${formatBDT(down)}</strong></div>
+                <div class="flex justify-between font-extrabold text-base pt-2 border-t border-zinc-200 dark:border-zinc-700"><span>Monthly (6 mo)</span><span class="text-blue-600 dark:text-blue-400">${formatBDT(monthly)}/mo</span></div>`;
+        }
+
+        function openTradeInModal() {
+            calculateTradeIn();
+            openModal('tradeInModal');
+        }
+
+        function calculateTradeIn() {
+            const base = Number(document.getElementById('tiModel').value || 0);
+            const mult = Number(document.getElementById('tiCondition').value || 1);
+            const est = Math.round(base * mult);
+            document.getElementById('tiValue').textContent = formatBDT(est);
+            const modelName = document.getElementById('tiModel').selectedOptions[0].text;
+            const msg = encodeURIComponent(`Hello Apple Play! I want to exchange my ${modelName}. Estimated value shown: ${formatBDT(est)}.`);
+            document.getElementById('tiWhatsAppBtn').href = `https://wa.me/8801351512487?text=${msg}`;
+        }
+
+        // Store Admin
+        function openAdminAuth() {
+            document.getElementById('adminPinInput').value = '';
+            openModal('adminAuthModal');
+        }
+
+        function verifyAdminPin() {
+            const pin = document.getElementById('adminPinInput').value.trim();
+            if (pin !== '1122') { toast('Invalid PIN'); return; }
+            closeModal('adminAuthModal');
+            renderAdminProducts();
+            renderAdminOrders();
+            openModal('adminPanelModal');
+        }
+
+        function switchAdminTab(tab) {
+            const isProd = tab === 'products';
+            document.getElementById('adminProductsView').classList.toggle('modal-hidden', !isProd);
+            document.getElementById('adminOrdersView').classList.toggle('modal-hidden', isProd);
+            document.getElementById('tabAdminProducts').className = isProd ? 'px-3 py-1 rounded-lg bg-white dark:bg-zinc-900 shadow-sm' : 'px-3 py-1 rounded-lg';
+            document.getElementById('tabAdminOrders').className = !isProd ? 'px-3 py-1 rounded-lg bg-white dark:bg-zinc-900 shadow-sm' : 'px-3 py-1 rounded-lg';
+        }
+
+        function renderAdminProducts() {
+            const el = document.getElementById('adminProductsList');
+            el.innerHTML = state.products.map(p => `
+                <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-800 flex items-center justify-between gap-2">
+                    <div><strong>${p.name}</strong> • ${p.category} • ${formatBDT(p.price)} • Stock: ${p.stock}</div>
+                    <div class="flex gap-1.5">
+                        <button onclick="editAdminProduct('${p.id}')" class="px-2.5 py-1 rounded-lg bg-zinc-200 dark:bg-zinc-700 font-semibold">Edit</button>
+                        <button onclick="deleteAdminProduct('${p.id}')" class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300 font-semibold">Delete</button>
+                    </div>
+                </div>`).join('');
+        }
+
+        function saveAdminProduct(e) {
+            e.preventDefault();
+            const id = document.getElementById('apId').value || 'ap-' + Date.now();
+            const obj = {
+                id,
+                name: document.getElementById('apName').value.trim(),
+                category: document.getElementById('apCategory').value,
+                price: Number(document.getElementById('apPrice').value),
+                storage: document.getElementById('apStorage').value.trim(),
+                bh: Number(document.getElementById('apBH').value) || 0,
+                stock: Number(document.getElementById('apStock').value) || 0,
+                condition: document.getElementById('apCondition').value.trim() || 'Verified',
+                warranty: '7 Days Replace',
+                variant: 'LL/A'
+            };
+            const idx = state.products.findIndex(p => p.id === id);
+            if (idx >= 0) state.products[idx] = { ...state.products[idx], ...obj };
+            else state.products.unshift(obj);
+            saveState();
+            renderProducts();
+            renderAdminProducts();
+            document.getElementById('adminProductForm').reset();
+            document.getElementById('apId').value = '';
+            toast('Product saved');
+        }
+
+        function editAdminProduct(id) {
+            const p = state.products.find(x => x.id === id);
+            if (!p) return;
+            document.getElementById('apId').value = p.id;
+            document.getElementById('apName').value = p.name;
+            document.getElementById('apCategory').value = p.category;
+            document.getElementById('apPrice').value = p.price;
+            document.getElementById('apStorage').value = p.storage || '';
+            document.getElementById('apBH').value = p.bh || '';
+            document.getElementById('apStock').value = p.stock || 0;
+            document.getElementById('apCondition').value = p.condition || '';
+        }
+
+        function deleteAdminProduct(id) {
+            state.products = state.products.filter(p => p.id !== id);
+            saveState();
+            renderProducts();
+            renderAdminProducts();
+            toast('Product deleted');
+        }
+
+        function renderAdminOrders() {
+            const el = document.getElementById('adminOrdersView');
+            if (!state.orders.length) {
+                el.innerHTML = `<div class="text-center py-8 text-zinc-500">No orders yet.</div>`;
+                return;
+            }
+            el.innerHTML = state.orders.map(o => `
+                <div class="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-800 flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <strong>${o.orderId}</strong> • ${o.name} (${o.phone}) • ${formatBDT(o.total)}
+                        <div class="text-zinc-500">${o.items.map(i => `${i.name} ×${i.qty}`).join(', ')}</div>
+                    </div>
+                    <select onchange="updateOrderStatus('${o.orderId}', this.value)" class="px-2.5 py-1 rounded-lg bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700">
+                        ${['Pending', 'Confirmed', 'Shipped', 'Delivered'].map(s => `<option value="${s}" ${o.status===s?'selected':''}>${s}</option>`).join('')}
+                    </select>
+                </div>`).join('');
+        }
+
+        function updateOrderStatus(orderId, status) {
+            const o = state.orders.find(x => x.orderId === orderId);
+            if (o) {
+                o.status = status;
+                saveState();
+                toast(`${orderId} → ${status}`);
+            }
+        }
+
+        // Escape key closes modals
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                ['adminPanelModal', 'adminAuthModal', 'invoiceModal', 'checkoutModal', 'cartDrawer', 'detailsModal', 'trackModal', 'emiModal', 'tradeInModal']
+                    .forEach(id => closeModal(id));
+            }
+        });
+
+        // Initialize Storefront
+        loadState();
+        updateCartBadge();
+        renderProducts();
+        updateLiveShopStatus();
+        setInterval(updateLiveShopStatus, 60000);
+        if (window.lucide) lucide.createIcons();
+    </script>
+</body>
+</html>
